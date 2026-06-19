@@ -1,0 +1,239 @@
+{
+    "id_campaign": 23,
+    "campaign_id": 23,
+    "campaign_name": "test campaign1",
+    "txt_campaign_name": "test campaign1",
+    "campaign_short_code": "test campaign1",
+    "campaign_type": null,
+    "manager": null,
+    "start_date": "2026-05-13",
+    "end_date": "2027-05-13",
+    "status": "A",
+    "status_bucket": "pending",
+    "assigned_waves_count": 1,
+    "total_assigned_surveys": 0,
+    "total_completed_surveys": 0,
+    "total_pending_surveys": 0,
+    "partially_completed_surveys": 0,
+    "not_started_campaigns": 0,
+    "capacity_counts": {
+        "contact_capacity": 0,
+        "batch_capacity": 0,
+        "active_members": 0
+    },
+    "approval_counts": {
+        "campaign_pending": 0,
+        "questionnaire_pending": 0,
+        "script_pending": 0,
+        "flyer_pending": 0
+    },
+    "runtime_flags": {
+        "model_campaign": "N",
+        "targeted_list": null,
+        "voice_recording_consent": "Y",
+        "video_recording_consent": "N",
+        "nonconsent_terminate": "Y",
+        "anonymize_names": "N",
+        "anonymous_response_check": "Y",
+        "allow_clarify_contact_check": "N",
+        "allow_secure_print": "N",
+        "proof_before_submit": "Y",
+        "invite_bids": "N"
+    },
+    "runtime_impact": [
+        {
+            "key": "model_campaign",
+            "enabled": false,
+            "description": "Campaign can be reused as a launch template for future programs."
+        },
+        {
+            "key": "targeted_list",
+            "enabled": false,
+            "description": "Survey execution requires a contact list before launch."
+        },
+        {
+            "key": "voice_recording_consent",
+            "enabled": true,
+            "description": "Runtime should collect voice recording consent before audio capture."
+        },
+        {
+            "key": "video_recording_consent",
+            "enabled": false,
+            "description": "Runtime should collect video recording consent before video capture."
+        },
+        {
+            "key": "nonconsent_terminate",
+            "enabled": true,
+            "description": "Survey should terminate when respondent does not consent."
+        },
+        {
+            "key": "anonymize_names",
+            "enabled": false,
+            "description": "Responder identity should be hidden in operational/reporting views."
+        },
+        {
+            "key": "anonymous_response_check",
+            "enabled": true,
+            "description": "Runtime should allow anonymous response validation checks."
+        },
+        {
+            "key": "allow_clarify_contact_check",
+            "enabled": false,
+            "description": "Survey submission may carry clarify-contact metadata."
+        },
+        {
+            "key": "allow_secure_print",
+            "enabled": false,
+            "description": "Secure print actions may be enabled for authorized users."
+        },
+        {
+            "key": "proof_before_submit",
+            "enabled": true,
+            "description": "Runtime should require proof before final submission."
+        },
+        {
+            "key": "invite_bids",
+            "enabled": false,
+            "description": "Campaign may participate in bidding/invite workflows."
+        }
+    ],
+    "assigned_waves": [
+        {
+            "id_campaign_wave": 30,
+            "id_campaign": 23,
+            "wave_name": "Wave for Campaign 23",
+            "txt_campaign_wave_name": "Wave for Campaign 23",
+            "start_date": "2026-05-13",
+            "end_date": "2031-05-12",
+            "dat_wave_start": "2026-05-13",
+            "dat_wave_end": "2031-05-12",
+            "questionnaire_id": 79,
+            "questionnaire_name": "Short Survey",
+            "contact_list_id": 42,
+            "contact_list_name": "Test Email List",
+            "delivery_head_id": "ravi",
+            "delivery_head_name": "ravi",
+            "requisitioner_id": null,
+            "requisitioner_name": null,
+            "target": 0,
+            "responses": 0,
+            "completed": 0,
+            "today": 0,
+            "progress": 0,
+            "pressure": "Not Started",
+            "flg_test_wave": "N",
+            "flg_one_question_format": "N",
+            "question_format_label": "Standard questionnaire flow",
+            "readiness": {
+                "has_questionnaire": true,
+                "has_contact_list": true,
+                "has_delivery_owner": true,
+                "has_requisitioner": false,
+                "active_window_valid": true
+            }
+        }
+    ],
+    "waves": [
+        {
+            "id_campaign_wave": 30,
+            "id_campaign": 23,
+            "wave_name": "Wave for Campaign 23",
+            "txt_campaign_wave_name": "Wave for Campaign 23",
+            "start_date": "2026-05-13",
+            "end_date": "2031-05-12",
+            "dat_wave_start": "2026-05-13",
+            "dat_wave_end": "2031-05-12",
+            "questionnaire_id": 79,
+            "questionnaire_name": "Short Survey",
+            "contact_list_id": 42,
+            "contact_list_name": "Test Email List",
+            "delivery_head_id": "ravi",
+            "delivery_head_name": "ravi",
+            "requisitioner_id": null,
+            "requisitioner_name": null,
+            "target": 0,
+            "responses": 0,
+            "completed": 0,
+            "today": 0,
+            "progress": 0,
+            "pressure": "Not Started",
+            "flg_test_wave": "N",
+            "flg_one_question_format": "N",
+            "question_format_label": "Standard questionnaire flow",
+            "readiness": {
+                "has_questionnaire": true,
+                "has_contact_list": true,
+                "has_delivery_owner": true,
+                "has_requisitioner": false,
+                "active_window_valid": true
+            }
+        }
+    ],
+    "members": [
+        {
+            "id": 37,
+            "login_id": "ravi",
+            "name": "ravi",
+            "role": "Manager",
+            "role_code": null,
+            "active": false,
+            "allow_response_submit": "N",
+            "contacts_capacity": 0,
+            "batch_size": 0,
+            "approval_counts": {
+                "campaign_pending": 0,
+                "questionnaire_pending": 0,
+                "script_pending": 0,
+                "flyer_pending": 0
+            }
+        }
+    ],
+    "scripts": [],
+    "wave_health": [
+        {
+            "id_campaign_wave": 30,
+            "id_campaign": 23,
+            "wave_name": "Wave for Campaign 23",
+            "txt_campaign_wave_name": "Wave for Campaign 23",
+            "start_date": "2026-05-13",
+            "end_date": "2031-05-12",
+            "dat_wave_start": "2026-05-13",
+            "dat_wave_end": "2031-05-12",
+            "questionnaire_id": 79,
+            "questionnaire_name": "Short Survey",
+            "contact_list_id": 42,
+            "contact_list_name": "Test Email List",
+            "delivery_head_id": "ravi",
+            "delivery_head_name": "ravi",
+            "requisitioner_id": null,
+            "requisitioner_name": null,
+            "target": 0,
+            "responses": 0,
+            "completed": 0,
+            "today": 0,
+            "progress": 0,
+            "pressure": "Not Started",
+            "flg_test_wave": "N",
+            "flg_one_question_format": "N",
+            "question_format_label": "Standard questionnaire flow",
+            "readiness": {
+                "has_questionnaire": true,
+                "has_contact_list": true,
+                "has_delivery_owner": true,
+                "has_requisitioner": false,
+                "active_window_valid": true
+            }
+        }
+    ],
+    "surveyor_performance": [
+        {
+            "enumerator": "ravi",
+            "assigned_waves": 1,
+            "responses": 0,
+            "completed": 0,
+            "pending": 0,
+            "avg_time_mins": 0,
+            "completion": 0
+        }
+    ]
+}
